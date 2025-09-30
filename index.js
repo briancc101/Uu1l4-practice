@@ -18,15 +18,21 @@ readingList.splice(0, 1)
 
 // OBJECTS
 // Task 3: Create a book object that has the keys title, author, and pages. Use values that make sense. 
-
+let bookObject = {
+    title: "Book",
+    author: "Author",
+    pages: 23456
+}
 
 // Task 4
 // Add a key hasRead to the book object and set it to false
+bookObject.hasRead = false
 
 // Console log object
+console.log(bookObject)
 
 // Console log the hasRead property
-
+console.log(bookObject.hasRead)
 
 // Commit changes this section with an appropriate commit message
 // -----------------
